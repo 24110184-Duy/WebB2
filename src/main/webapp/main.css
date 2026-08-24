@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px 40px;
+    color: #333;
+}
+
+h1, h2 {
+    color: #008080; /* Màu xanh teal giống ảnh */
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 1.5em;
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-size: 1.1em;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 0.9em;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 5px;
+}
+
+.form-group label {
+    display: inline-block;
+    width: 120px;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 250px;
+    padding: 3px;
+    border: 1px solid #999;
+}
+
+.radio-group label, .checkbox-group label {
+    font-size: 0.9em;
+    font-weight: normal;
+}
+
+.radio-group input, .checkbox-group input {
+    margin-right: 5px;
+}
+
+.radio-group {
+    margin-bottom: 15px;
+}
+
+.checkbox-group {
+    margin-bottom: 10px;
+}
+
+.dropdown-group {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: 0.9em;
+}
+
+.dropdown-group label {
+    font-weight: normal;
+}
+
+.submit-btn {
+    padding: 3px 15px;
+    background-color: #e0e0e0;
+    border: 1px solid #777;
+    cursor: pointer;
+}
